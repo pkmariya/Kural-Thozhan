@@ -1,0 +1,24 @@
+name: kural_thozhan
+description: "குறள் காட்டும் வழி — a Thirukkural wisdom companion. Ask a word or a question and get a relevant Kural, its English verse and meaning."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/thirukkural.json
+    - assets/data/topics.json
+    - assets/images/thiruvalluvar.png

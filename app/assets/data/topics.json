@@ -1,0 +1,933 @@
+[
+ {
+  "chapter": 1,
+  "name_ta": "கடவுள் வாழ்த்து",
+  "translit": "Katavul Vaazhththu",
+  "translation": "The Praise of God",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 2,
+  "name_ta": "வான்சிறப்பு",
+  "translit": "Vaansirappu",
+  "translation": "The Blessing of Rain",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 3,
+  "name_ta": "நீத்தார் பெருமை",
+  "translit": "Neeththaar Perumai",
+  "translation": "The Greatness of Ascetics",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 4,
+  "name_ta": "அறன் வலியுறுத்தல்",
+  "translit": "Aran Valiyuruththal",
+  "translation": "Assertion of the Strength of Virtue",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 5,
+  "name_ta": "இல்வாழ்க்கை",
+  "translit": "Ilvaazhkkai",
+  "translation": "Domestic Life",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 6,
+  "name_ta": "வாழ்க்கைத் துணைநலம்",
+  "translit": "Vaazhkkaith Thunainalam",
+  "translation": "The Worth of a Wife",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 7,
+  "name_ta": "மக்கட்பேறு",
+  "translit": "Pudhalvaraip Perudhal",
+  "translation": "The Wealth of Children",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 8,
+  "name_ta": "அன்புடைமை",
+  "translit": "Anputaimai",
+  "translation": "The Possession of Love",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 9,
+  "name_ta": "விருந்தோம்பல்",
+  "translit": "Virundhompal",
+  "translation": "Hospitality",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 10,
+  "name_ta": "இனியவை கூறல்",
+  "translit": "Iniyavaikooral",
+  "translation": "The Utterance of Pleasant Words",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 11,
+  "name_ta": "செய்ந்நன்றியறிதல்",
+  "translit": "Seynnandri Aridhal",
+  "translation": "Gratitude",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 12,
+  "name_ta": "நடுவு நிலைமை",
+  "translit": "Natuvu Nilaimai",
+  "translation": "Impartiality",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 13,
+  "name_ta": "அடக்கம் உடைமை",
+  "translit": "Atakkamutaimai",
+  "translation": "The Possession of Self-restraint",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 14,
+  "name_ta": "ஒழுக்கம் உடைமை",
+  "translit": "Ozhukkamutaimai",
+  "translation": "The Possession of Decorum",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 15,
+  "name_ta": "பிறனில் விழையாமை",
+  "translit": "Piranil Vizhaiyaamai",
+  "translation": "Not coveting another\"s Wife",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 16,
+  "name_ta": "பொறையுடைமை",
+  "translit": "Poraiyutaimai",
+  "translation": "The Possession of Patience, Forbearance",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 17,
+  "name_ta": "அழுக்காறாமை",
+  "translit": "Azhukkaaraamai",
+  "translation": "Not Envying",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 18,
+  "name_ta": "வெஃகாமை",
+  "translit": "Veqkaamai",
+  "translation": "Not Coveting",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 19,
+  "name_ta": "புறங்கூறாமை",
+  "translit": "Purangooraamai",
+  "translation": "Not Backbiting",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 20,
+  "name_ta": "பயனில சொல்லாமை",
+  "translit": "Payanila Sollaamai",
+  "translation": "Against Vain Speaking",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 21,
+  "name_ta": "தீவினையச்சம்",
+  "translit": "Theevinaiyachcham",
+  "translation": "Dread of Evil Deeds",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 22,
+  "name_ta": "ஒப்புரவறிதல்",
+  "translit": "Oppuravaridhal",
+  "translation": "Duty to Society",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 23,
+  "name_ta": "ஈகை",
+  "translit": "Eekai",
+  "translation": "Giving",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 24,
+  "name_ta": "புகழ்",
+  "translit": "Pukazh",
+  "translation": "Renown",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 25,
+  "name_ta": "அருளுடைமை",
+  "translit": "Arulutaimai",
+  "translation": "Compassion",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 26,
+  "name_ta": "புலால் மறுத்தல்",
+  "translit": "Pulaanmaruththal",
+  "translation": "Abstinence from Flesh",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 27,
+  "name_ta": "தவம்",
+  "translit": "Thavam",
+  "translation": "Penance",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 28,
+  "name_ta": "கூடா ஒழுக்கம்",
+  "translit": "Kootaavozhukkam",
+  "translation": "Imposture",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 29,
+  "name_ta": "கள்ளாமை",
+  "translit": "Kallaamai",
+  "translation": "The Absence of Fraud",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 30,
+  "name_ta": "வாய்மை",
+  "translit": "Vaaimai",
+  "translation": "Veracity",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 31,
+  "name_ta": "வெகுளாமை",
+  "translit": "Vekulaamai",
+  "translation": "Restraining Anger",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 32,
+  "name_ta": "இன்னா செய்யாமை",
+  "translit": "Innaaseyyaamai",
+  "translation": "Not doing Evil",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 33,
+  "name_ta": "கொல்லாமை",
+  "translit": "Kollaamai",
+  "translation": "Not killing",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 34,
+  "name_ta": "நிலையாமை",
+  "translit": "Nilaiyaamai",
+  "translation": "Instability",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 35,
+  "name_ta": "துறவு",
+  "translit": "Thuravu",
+  "translation": "Renunciation",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 36,
+  "name_ta": "மெய்யுணர்தல்",
+  "translit": "Meyyunardhal",
+  "translation": "Truth-Conciousness",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 37,
+  "name_ta": "அவா அறுத்தல்",
+  "translit": "Avaavaruththal",
+  "translation": "Curbing of Desire",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 38,
+  "name_ta": "ஊழ்",
+  "translit": "Oozh",
+  "translation": "Fate",
+  "section": "Virtue"
+ },
+ {
+  "chapter": 39,
+  "name_ta": "இறைமாட்சி",
+  "translit": "Iraimaatchi",
+  "translation": "The Greatness of a King",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 40,
+  "name_ta": "கல்வி",
+  "translit": "Kalvi",
+  "translation": "Learning",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 41,
+  "name_ta": "கல்லாமை",
+  "translit": "Kallaamai",
+  "translation": "Ignorance",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 42,
+  "name_ta": "கேள்வி",
+  "translit": "Kelvi",
+  "translation": "Hearing",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 43,
+  "name_ta": "அறிவுடைமை",
+  "translit": "Arivutaimai",
+  "translation": "The Possession of Knowledge",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 44,
+  "name_ta": "குற்றங்கடிதல்",
+  "translit": "Kutrangatidhal",
+  "translation": "The Correction of Faults",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 45,
+  "name_ta": "பெரியாரைத் துணைக்கோடல்",
+  "translit": "Periyaaraith Thunaikkotal",
+  "translation": "Seeking the Aid of Great Men",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 46,
+  "name_ta": "சிற்றினம் சேராமை",
+  "translit": "Sitrinanjeraamai",
+  "translation": "Avoiding mean Associations",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 47,
+  "name_ta": "தெரிந்து செயல்வகை",
+  "translit": "Therindhuseyalvakai",
+  "translation": "Acting after due Consideration",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 48,
+  "name_ta": "வலியறிதல்",
+  "translit": "Valiyaridhal",
+  "translation": "The Knowledge of Power",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 49,
+  "name_ta": "காலமறிதல்",
+  "translit": "Kaalamaridhal",
+  "translation": "Knowing the fitting Time",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 50,
+  "name_ta": "இடனறிதல்",
+  "translit": "Itanaridhal",
+  "translation": "Knowing the Place",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 51,
+  "name_ta": "தெரிந்து தெளிதல்",
+  "translit": "Therindhudhelidhal",
+  "translation": "Selection and Confidence",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 52,
+  "name_ta": "தெரிந்து வினையாடல்",
+  "translit": "Therindhuvinaiyaatal",
+  "translation": "Selection and Employment",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 53,
+  "name_ta": "சுற்றந் தழால்",
+  "translit": "Sutrandhazhaal",
+  "translation": "Cherishing Kinsmen",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 54,
+  "name_ta": "பொச்சாவாமை",
+  "translit": "Pochchaavaamai",
+  "translation": "Unforgetfulness",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 55,
+  "name_ta": "செங்கோன்மை",
+  "translit": "Sengonmai",
+  "translation": "The Right Sceptre",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 56,
+  "name_ta": "கொடுங்கோன்மை",
+  "translit": "Kotungonmai",
+  "translation": "The Cruel Sceptre",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 57,
+  "name_ta": "வெருவந்த செய்யாமை",
+  "translit": "Veruvandhaseyyaamai",
+  "translation": "Absence of Terrorism",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 58,
+  "name_ta": "கண்ணோட்டம்",
+  "translit": "Kannottam",
+  "translation": "Benignity",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 59,
+  "name_ta": "ஒற்றாடல்",
+  "translit": "Otraatal",
+  "translation": "Detectives",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 60,
+  "name_ta": "ஊக்கம் உடைமை",
+  "translit": "Ookkamutaimai",
+  "translation": "Energy",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 61,
+  "name_ta": "மடி இன்மை",
+  "translit": "Matiyinmai",
+  "translation": "Unsluggishness",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 62,
+  "name_ta": "ஆள்வினை உடைமை",
+  "translit": "Aalvinaiyutaimai",
+  "translation": "Manly Effort",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 63,
+  "name_ta": "இடுக்கண் அழியாமை",
+  "translit": "Itukkan Azhiyaamai",
+  "translation": "Hopefulness in Trouble",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 64,
+  "name_ta": "அமைச்சு",
+  "translit": "Amaichchu",
+  "translation": "The Office of Minister of state",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 65,
+  "name_ta": "சொல்வன்மை",
+  "translit": "Solvanmai",
+  "translation": "Power of Speech",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 66,
+  "name_ta": "வினைத் தூய்மை",
+  "translit": "Vinaiththooimai",
+  "translation": "Purity in Action",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 67,
+  "name_ta": "வினைத்திட்பம்",
+  "translit": "Vinaiththitpam",
+  "translation": "Power in Action",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 68,
+  "name_ta": "வினை செயல்வகை",
+  "translit": "Vinaiseyalvakai",
+  "translation": "Modes of Action",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 69,
+  "name_ta": "தூது",
+  "translit": "Thoodhu",
+  "translation": "The Envoy",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 70,
+  "name_ta": "மன்னரைச் சேர்ந்து ஒழுகல்",
+  "translit": "Mannaraich Cherndhozhudhal",
+  "translation": "Conduct in the Presence of the King",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 71,
+  "name_ta": "குறிப்பறிதல்",
+  "translit": "Kuripparidhal",
+  "translation": "The Knowledge of Indications",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 72,
+  "name_ta": "அவை அறிதல்",
+  "translit": "Avaiyaridhal",
+  "translation": "The Knowledge of the Council Chamber",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 73,
+  "name_ta": "அவை அஞ்சாமை",
+  "translit": "Avaiyanjaamai",
+  "translation": "Not to dread the Council",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 74,
+  "name_ta": "நாடு",
+  "translit": "Naatu",
+  "translation": "The Land",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 75,
+  "name_ta": "அரண்",
+  "translit": "Aran",
+  "translation": "The Fortification",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 76,
+  "name_ta": "பொருள் செயல்வகை",
+  "translit": "Porulseyalvakai",
+  "translation": "Way of Accumulating Wealth",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 77,
+  "name_ta": "படை மாட்சி",
+  "translit": "Pataimaatchi",
+  "translation": "The Excellence of an Army",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 78,
+  "name_ta": "படைச் செருக்கு",
+  "translit": "Pataichcherukku",
+  "translation": "Military Spirit",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 79,
+  "name_ta": "நட்பு",
+  "translit": "Natpu",
+  "translation": "Friendship",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 80,
+  "name_ta": "நட்பாராய்தல்",
+  "translit": "Natpaaraaidhal",
+  "translation": "Investigation in forming Friendships",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 81,
+  "name_ta": "பழைமை",
+  "translit": "Pazhaimai",
+  "translation": "Familiarity",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 82,
+  "name_ta": "தீ நட்பு",
+  "translit": "Thee Natpu",
+  "translation": "Evil Friendship",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 83,
+  "name_ta": "கூடா நட்பு",
+  "translit": "Kootaanatpu",
+  "translation": "Unreal Friendship",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 84,
+  "name_ta": "பேதைமை",
+  "translit": "Pedhaimai",
+  "translation": "Folly",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 85,
+  "name_ta": "புல்லறிவாண்மை",
+  "translit": "Pullarivaanmai",
+  "translation": "Ignorance",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 86,
+  "name_ta": "இகல்",
+  "translit": "Ikal",
+  "translation": "Hostility",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 87,
+  "name_ta": "பகை மாட்சி",
+  "translit": "Pakaimaatchi",
+  "translation": "The Might of Hatred",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 88,
+  "name_ta": "பகைத்திறம் தெரிதல்",
+  "translit": "Pakaiththirandheridhal",
+  "translation": "Knowing the Quality of Hate",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 89,
+  "name_ta": "உட்பகை",
+  "translit": "Utpakai",
+  "translation": "Enmity within",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 90,
+  "name_ta": "பெரியாரைப் பிழையாமை",
+  "translit": "Periyaaraip Pizhaiyaamai",
+  "translation": "Not Offending the Great",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 91,
+  "name_ta": "பெண்வழிச் சேறல்",
+  "translit": "Penvazhichcheral",
+  "translation": "Being led by Women",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 92,
+  "name_ta": "வரைவின் மகளிர்",
+  "translit": "Varaivinmakalir",
+  "translation": "Wanton Women",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 93,
+  "name_ta": "கள்ளுண்ணாமை",
+  "translit": "Kallunnaamai",
+  "translation": "Not Drinking Palm-Wine",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 94,
+  "name_ta": "சூது",
+  "translit": "Soodhu",
+  "translation": "Gambling",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 95,
+  "name_ta": "மருந்து",
+  "translit": "Marundhu",
+  "translation": "Medicine",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 96,
+  "name_ta": "குடிமை",
+  "translit": "Kutimai",
+  "translation": "Nobility",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 97,
+  "name_ta": "மானம்",
+  "translit": "Maanam",
+  "translation": "Honour",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 98,
+  "name_ta": "பெருமை",
+  "translit": "Perumai",
+  "translation": "Greatness",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 99,
+  "name_ta": "சான்றாண்மை",
+  "translit": "Saandraanmai",
+  "translation": "Perfectness",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 100,
+  "name_ta": "பண்புடைமை",
+  "translit": "Panputaimai",
+  "translation": "Courtesy",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 101,
+  "name_ta": "நன்றியில் செல்வம்",
+  "translit": "Nandriyilselvam",
+  "translation": "Wealth without Benefaction",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 102,
+  "name_ta": "நாணுடைமை",
+  "translit": "Naanutaimai",
+  "translation": "Shame",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 103,
+  "name_ta": "குடிசெயல் வகை",
+  "translit": "Kutiseyalvakai",
+  "translation": "The Way of Maintaining the Family",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 104,
+  "name_ta": "உழவு",
+  "translit": "Uzhavu",
+  "translation": "Farming",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 105,
+  "name_ta": "நல்குரவு",
+  "translit": "Nalkuravu",
+  "translation": "Poverty",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 106,
+  "name_ta": "இரவு",
+  "translit": "Iravu",
+  "translation": "Mendicancy",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 107,
+  "name_ta": "இரவச்சம்",
+  "translit": "Iravachcham",
+  "translation": "The Dread of Mendicancy",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 108,
+  "name_ta": "கயமை",
+  "translit": "Kayamai",
+  "translation": "Baseness",
+  "section": "Wealth"
+ },
+ {
+  "chapter": 109,
+  "name_ta": "தகை அணங்குறுத்தல்",
+  "translit": "Thakaiyananguruththal",
+  "translation": "The Pre-marital love",
+  "section": "Love"
+ },
+ {
+  "chapter": 110,
+  "name_ta": "குறிப்பறிதல்",
+  "translit": "Kuripparidhal",
+  "translation": "Recognition of the Signs ",
+  "section": "Love"
+ },
+ {
+  "chapter": 111,
+  "name_ta": "புணர்ச்சி மகிழ்தல்",
+  "translit": "Punarchchimakizhdhal",
+  "translation": "Rejoicing in the Embrace",
+  "section": "Love"
+ },
+ {
+  "chapter": 112,
+  "name_ta": "நலம் புனைந்து உரைத்தல்",
+  "translit": "Nalampunaindhuraiththal",
+  "translation": "The Praise of her Beauty",
+  "section": "Love"
+ },
+ {
+  "chapter": 113,
+  "name_ta": "காதற் சிறப்புரைத்தல்",
+  "translit": "Kaadharsirappuraiththal",
+  "translation": "Declaration of Love\"s special Excellence",
+  "section": "Love"
+ },
+ {
+  "chapter": 114,
+  "name_ta": "நாணுத் துறவுரைத்தல்",
+  "translit": "Naanuththuravuraiththal",
+  "translation": "The Abandonment of Reserve",
+  "section": "Love"
+ },
+ {
+  "chapter": 115,
+  "name_ta": "அலர் அறிவுறுத்தல்",
+  "translit": "Alararivuruththal",
+  "translation": "The Announcement of the Rumour",
+  "section": "Love"
+ },
+ {
+  "chapter": 116,
+  "name_ta": "பிரிவு ஆற்றாமை",
+  "translit": "Pirivaatraamai",
+  "translation": "Separation unendurable",
+  "section": "Love"
+ },
+ {
+  "chapter": 117,
+  "name_ta": "படர்மெலிந் திரங்கல்",
+  "translit": "Patarmelindhirangal",
+  "translation": "Complainings",
+  "section": "Love"
+ },
+ {
+  "chapter": 118,
+  "name_ta": "கண் விதுப்பழிதல்",
+  "translit": "Kanvidhuppazhidhal",
+  "translation": "Eyes consumed with Grief",
+  "section": "Love"
+ },
+ {
+  "chapter": 119,
+  "name_ta": "பசப்புறு பருவரல்",
+  "translit": "Pasapparuparuvaral",
+  "translation": "The Pallid Hue",
+  "section": "Love"
+ },
+ {
+  "chapter": 120,
+  "name_ta": "தனிப்படர் மிகுதி",
+  "translit": "Thanippatarmikudhi",
+  "translation": "The Solitary Anguish",
+  "section": "Love"
+ },
+ {
+  "chapter": 121,
+  "name_ta": "நினைந்தவர் புலம்பல்",
+  "translit": "Ninaindhavarpulampal",
+  "translation": "Sad Memories",
+  "section": "Love"
+ },
+ {
+  "chapter": 122,
+  "name_ta": "கனவுநிலை உரைத்தல்",
+  "translit": "Kanavunilaiyuraiththal",
+  "translation": "The Visions of the Night",
+  "section": "Love"
+ },
+ {
+  "chapter": 123,
+  "name_ta": "பொழுதுகண்டு இரங்கல்",
+  "translit": "Pozhudhukantirangal",
+  "translation": "Lamentations at Eventide",
+  "section": "Love"
+ },
+ {
+  "chapter": 124,
+  "name_ta": "உறுப்புநலன் அழிதல்",
+  "translit": "Uruppunalanazhidhal",
+  "translation": "Wasting Away",
+  "section": "Love"
+ },
+ {
+  "chapter": 125,
+  "name_ta": "நெஞ்சொடு கிளத்தல்",
+  "translit": "Nenjotukilaththal",
+  "translation": "Soliloquy",
+  "section": "Love"
+ },
+ {
+  "chapter": 126,
+  "name_ta": "நிறையழிதல்",
+  "translit": "Niraiyazhidhal",
+  "translation": "Reserve Overcome",
+  "section": "Love"
+ },
+ {
+  "chapter": 127,
+  "name_ta": "அவர்வயின் விதும்பல்",
+  "translit": "Avarvayinvidhumpal",
+  "translation": "Mutual Desire",
+  "section": "Love"
+ },
+ {
+  "chapter": 128,
+  "name_ta": "குறிப்பறிவுறுத்தல்",
+  "translit": "Kuripparivuruththal",
+  "translation": "The Reading of the Signs",
+  "section": "Love"
+ },
+ {
+  "chapter": 129,
+  "name_ta": "புணர்ச்சி விதும்பல்",
+  "translit": "Punarchchividhumpal",
+  "translation": "Desire for Reunion",
+  "section": "Love"
+ },
+ {
+  "chapter": 130,
+  "name_ta": "நெஞ்சொடு புலத்தல்",
+  "translit": "Nenjotupulaththal",
+  "translation": "Expostulation with Oneself",
+  "section": "Love"
+ },
+ {
+  "chapter": 131,
+  "name_ta": "புலவி",
+  "translit": "Pulavi",
+  "translation": "Pouting",
+  "section": "Love"
+ },
+ {
+  "chapter": 132,
+  "name_ta": "புலவி நுணுக்கம்",
+  "translit": "Pulavi Nunukkam",
+  "translation": "Feigned Anger",
+  "section": "Love"
+ },
+ {
+  "chapter": 133,
+  "name_ta": "ஊடலுவகை",
+  "translit": "Ootaluvakai",
+  "translation": "The Pleasures of Temporary Variance",
+  "section": "Love"
+ }
+]

@@ -1,0 +1,16 @@
+# Keep the build context small and the image reproducible.
+build/
+.dart_tool/
+.git/
+.idea/
+*.iml
+# Native platforms aren't needed for the web build:
+android/
+ios/
+macos/
+windows/
+linux/
+# Local key material must never enter an image:
+android/key.properties
+*.jks
+*.keystore

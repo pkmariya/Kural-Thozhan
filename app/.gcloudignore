@@ -1,0 +1,21 @@
+# Controls what `gcloud run deploy --source .` uploads to Cloud Build.
+# If this file exists, gcloud uses it INSTEAD of .gitignore.
+# We must keep web/, lib/, assets/, pubspec.yaml, Dockerfile and nginx.conf.
+
+.git/
+.dart_tool/
+build/
+.idea/
+*.iml
+
+# Native platforms aren't used by the web/Cloud Run build:
+android/
+ios/
+macos/
+windows/
+linux/
+
+# Never upload signing secrets:
+*.jks
+*.keystore
+android/key.properties
